@@ -31,11 +31,11 @@ kinda obsessive about everything i build
 <p align="center"><sub>▶ <a href="https://github.com/user-attachments/assets/ca34406c-c111-4bfc-992c-5886b480b1a3">the way of the ronin soundtrack</a> - tap to play with sound</sub></p>
 <p align="center">
 <sub>four paths, four kinds of work - every merged pull request lives here.<br>
-<b>165 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
+<b>166 merged prs</b> and counting; the quest renews itself with each new merge.</sub><br><br>
 <a href="#user-content-xp-mind"><b>心 the way of the mind</b> · 23</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-blade"><b>刃 the way of the blade</b> · 9</a> &nbsp;·&nbsp;
 <a href="#user-content-xp-chain"><b>鎖 the way of the chain</b> · 80</a> &nbsp;·&nbsp;
-<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 53</a><br>
+<a href="#user-content-xp-scroll"><b>巻 the way of the scroll</b> · 54</a><br>
 </p>
 </details>
 
@@ -230,7 +230,7 @@ kinda obsessive about everything i build
 </details>
 
 <details name="xp">
-<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>53 merged prs</b></summary>
+<summary><b>巻 the way of the scroll</b> - the formstr suite, shipped · <b>54 merged prs</b></summary>
 <a id="xp-scroll"></a>
 <p align="center"><img src="assets/xp_scroll.gif" width="560"></p>
 <p align="center"><b>formstr, aossie &amp; community</b></p>
@@ -272,7 +272,8 @@ kinda obsessive about everything i build
 <sub><a href="https://github.com/formstr-hq/nostr-docs/pull/37"><b>#37</b></a> Validates image MIME type before conversion · may 14, 2026</sub><br>
 <sub><a href="https://github.com/formstr-hq/nostr-docs/pull/21"><b>#21</b></a> Adds export support for docs in various file types · apr 22, 2026</sub><br>
 <br>
-<sub><b>formstr-hq/sheets</b> · 5 merged</sub><br>
+<sub><b>formstr-hq/sheets</b> · 6 merged</sub><br>
+<sub><a href="https://github.com/formstr-hq/sheets/pull/12"><b>#12</b></a> Adds a desktop app for Windows, macOS and Linux, built with Tauri 2 from the same Vite build as the website · dec 30, 2026</sub><br>
 <sub><a href="https://github.com/formstr-hq/sheets/pull/8"><b>#8</b></a> What changes Saves always go to Blossom · dec 2, 2026</sub><br>
 <sub><a href="https://github.com/formstr-hq/sheets/pull/6"><b>#6</b></a> Ids containing :, ( or ) are not supported in id tokens · nov 27, 2026</sub><br>
 <sub><a href="https://github.com/formstr-hq/sheets/pull/5"><b>#5</b></a> The editor owns saving, remote updates and exports around it · nov 27, 2026</sub><br>
